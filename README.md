@@ -1,4 +1,8 @@
-# crossly-sdk-gen
+# crossly-sdk-gen (retired)
+
+> **This repository is archived.** Since 2026-11-27 each Crossly SDK regenerates and releases itself from its own repo:
+> [Python](https://github.com/crossly-dev/crossly-python) · [Go](https://github.com/crossly-dev/crossly-go) · [Ruby](https://github.com/crossly-dev/crossly-ruby) · [PHP](https://github.com/crossly-dev/crossly-php) · [Java](https://github.com/crossly-dev/crossly-java) · [Kotlin](https://github.com/crossly-dev/crossly-kotlin) · [C#](https://github.com/crossly-dev/crossly-csharp) · [Rust](https://github.com/crossly-dev/crossly-rust) · [Swift](https://github.com/crossly-dev/crossly-swift) · [Dart](https://github.com/crossly-dev/crossly-dart) · [Elixir](https://github.com/crossly-dev/crossly-elixir) · [TypeScript (fetch)](https://github.com/crossly-dev/crossly-typescript-fetch).
+> The OpenAPI specs are in [crossly-openapi](https://github.com/crossly-dev/crossly-openapi). SDK guide: https://crossly.net/docs/api-sdks. What follows is kept for history.
 
 Generates, compile-checks and publishes the Crossly SDKs for twelve languages from
 the public OpenAPI specs. Everything here runs on GitHub Actions.
